@@ -7,7 +7,7 @@ Syntex: `optimizer(@optim_function*, solver_name*, @approximator*, options)`
 function values aka fval (in case of function value exist) and _approximator_ calculated results, absolute errors, residual errors etc.
 
 **Note**: It will run in command window and not in optimization tool box. Furthermore, this will not save results in a file by default, an option with save should be called in optimizer
-to save results automatically. See **save **in [options](#).
+to save results automatically. See **save **in [options](https://github.com/asdkazmi/Matlab-Multiple-Optimization-Run/wiki/2_Options).
 
 * `optim_function: {type: function_handle or false}`
 
@@ -26,4 +26,4 @@ _approximator_ will be a function which will be used to calculate approximated s
 
 * `**options**: {type: struct, structer with fieldnames and values}`
 
-_options_ is extra argument of Optimizer function which provide very flexibility to run optimization multiple times or to calculate absolute or residual errors etc and it is actual power and purpose for writing this function. There are many options available see [Options](#)
+_options_ is extra argument of Optimizer function which provide very flexibility to run optimization multiple times or to calculate absolute or residual errors etc and it is actual power and purpose for writing this function. There are many options available see [Options](https://github.com/asdkazmi/Matlab-Multiple-Optimization-Run/wiki/2_Options)
