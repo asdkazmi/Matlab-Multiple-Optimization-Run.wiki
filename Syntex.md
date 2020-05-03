@@ -1,5 +1,3 @@
-# **Welcome to the Matlab-Multiple-Optimization-Run wiki!**
-
 This function provide flexibility for running optimization of Matlab optim tool solvers multiple times and obtaining absolute errors, residual errors and many other tables for optimization of problems. 
 
 Syntex: `optimizer(@optim_function*, solver_name*, @approximator*, options)`
